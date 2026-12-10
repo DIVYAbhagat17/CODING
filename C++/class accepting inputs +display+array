@@ -1,0 +1,76 @@
+#include<iostream>
+using namespace std;
+class course{
+  public:
+  string coursename;
+  int coursecode;
+  int credits;
+  int maxstudents;
+  string students[50];
+  int count=0;
+  void getdata(){
+    cout<<"ENTER YOURS DETAILS:\n";
+    cout<<"enter coursename:"<<endl;
+    cin>>coursename;
+    cout<<"enter coursecode:"<<endl;
+    cin>>coursecode;
+    cout<<"enter credits:"<<endl;
+    cin>>credits;
+    cout<<"enter maxstudents:"<<endl;
+    cin>>maxstudents;
+    
+  }
+  void enrollstudent()
+  {
+    if(count<maxstudents){
+      cout<<"enter student name:";
+      cin>>students[count];
+      count++;
+    }
+    else{
+      cout<<"its full"<<endl;
+    }
+  }
+  void display(){
+    cout<<"DISPLAYED RESULT:"<<endl;
+    cout<<"coursename is:"<<coursename<<endl;
+    cout<<"coursecode is:"<<coursecode<<endl;
+    cout<<"credits are:"<<credits<<endl;
+    cout<<"\nmaxstudents are:\n"<<maxstudents<<endl;
+    cout<<"enrolled students are:";
+    for(int i=0;i<count;i++){
+      cout<<students[i]<<endl;
+    }
+  }
+  };
+  int main(){
+    course s;
+    s.getdata();
+    s.enrollstudent();
+    s.enrollstudent();
+    s.display();
+    return 0;
+  }
+
+
+output:
+ENTER YOURS DETAILS:
+enter coursename:
+oops
+enter coursecode:
+6
+enter credits:
+6
+enter maxstudents:
+2
+enter student name:divya
+enter student name:rahul
+DISPLAYED RESULT:
+coursename is:oops
+coursecode is:6
+credits are:6
+
+maxstudents are:
+2
+enrolled studentsdivya
+rahul
