@@ -1,0 +1,28 @@
+
+#include <iostream>
+using namespace std;
+template<class T1,class T2>
+class add{
+    T1 a;
+    T2 b;
+    public:
+    add(T1 x,T2 y){
+        a=x;
+        b=y;
+    }
+    void display(){
+        
+        cout<<"add:"<<a+b<<endl;
+    }
+};
+int main(){
+    add<int ,int>a1(1,2);
+    a1.display();
+    add<int,float>a2(1,2.3);
+    a2.display();
+    return 0;
+}
+
+output:
+add:3
+add:3.3
