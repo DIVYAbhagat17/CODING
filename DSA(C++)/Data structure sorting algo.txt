@@ -1,3 +1,17 @@
+ALL THE PROGRAMS:
+1)linear+binary
+2)bubble+insertion
+3)Quick Sort+Insertion Sort
+4)Singly Linked List – Insertion, Deletion and Traversal
+5)Stack using Singly Linked List (LIFO).
+6)implement Queue using Singly Linked List (FIFO).
+7)Binary Search Tree (BST) with insertion, deletion and traversal
+8)BFS using Adjacency Matrix
+9) DFS using Adjacency Matrix
+10) write a program to store and display the roll no and names of five students
+
+
+
 1)	Linear+Binary
 
 #include <iostream>
