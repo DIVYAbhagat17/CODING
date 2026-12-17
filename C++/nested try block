@@ -1,0 +1,28 @@
+
+#include <iostream>
+using namespace std;
+int main() {
+    try{
+        cout<<"outer try block"<<endl;
+        throw 10;
+    
+    try{
+        cout<<"inner try block"<<endl;
+        
+    }
+    catch(int x)
+    {
+        cout<<"inner exception caught:"<<x<<endl;
+        
+    }
+}
+catch(int x){
+    cout<<"outer exception caught:"<<x;
+}
+
+    
+    return 0;
+}
+ouput:
+outer try block
+outer exception caught:10
