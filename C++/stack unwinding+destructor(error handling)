@@ -1,0 +1,35 @@
+Stack Unwinding :
+In C++, stack unwinding is the runtime process of removing function entries from the call stack and destroying local objects 
+when an exception is thrown.
+(if the exception is not handled in the current function the function is exited. local objects of that fucntion are destroyed 
+automatically and their destructors are called.)
+
+Code:
+#include <iostream>
+using namespace std;
+class Demo{
+    public:
+    Demo(){
+        cout<<"its a constructor"<<endl;
+    }
+    ~Demo(){
+        cout<<"its a destructor";
+    }
+};
+int main(){
+
+    try{
+        Demo obj;
+        cout<<"this is try block"<<endl;
+
+    }
+    catch(int x){
+        cout<<"error found"<<endl;
+        }
+return 0;
+}
+
+Output:
+its a constructor
+this is try block
+its a destructor
